@@ -6,7 +6,7 @@ I turn raw data into insights and working products using Python, SQL, Machine Le
 
 ## Featured Project
 
-**[10-K Intelligence](https://github.com/ayush-antil/REPO-NAME)** - RAG assistant that answers questions about SEC 10-K filings (Amazon, NVIDIA, Starbucks, JPMorgan) with source citations.
+**[10-K Intelligence](https://github.com/ayush-antil/10k-Intelligence-Rag)** - RAG assistant that answers questions about SEC 10-K filings (Amazon, NVIDIA, Starbucks, JPMorgan) with source citations.
 
 - Pipeline: PDF ingestion, chunking, local embeddings, ChromaDB retrieval, Gemini answers grounded in retrieved context
 - Evaluated retrieval accuracy on a hand-built question set and ran a chunk-size ablation
