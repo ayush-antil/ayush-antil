@@ -1,6 +1,6 @@
 # Hi, I'm Ayush
 
-MCA student | Data Science Diploma (DUCAT) | BCA graduate
+MCA student | Data Science Diploma (DUCAT) | BCA graduate 
 
 I turn raw data into insights and working products using Python, SQL, Machine Learning, NLP and RAG.
 
