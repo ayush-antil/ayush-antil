@@ -21,7 +21,6 @@ I turn raw data into insights and working products using Python, SQL, Machine Le
 - **[Movie Review Sentiment Classifier](https://github.com/ayush-antil/movie-review-sentiment-classifier)** - TF-IDF + Logistic Regression on 50K IMDB reviews, deployed as a Streamlit app
 - **[Olympic Analysis](https://github.com/ayush-antil/Olympic-analysis)** - 120 years of Olympic data: medal trends, demographics, country performance
 - **[Stock Market Prediction](https://github.com/ayush-antil/stock-market-prediction)** - Walk-forward backtested S&P 500 direction model, compared against buy-and-hold
-- **[Monthly Temperature Forecasting](https://github.com/ayush-antil/REPO-NAME)** - India temperature, 1901-2017, with time-series CV; final model reached R2 0.954 and MAE 0.52 C
 
 ## Skills
 
